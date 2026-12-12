@@ -1,0 +1,8 @@
+customtkinter
+requests
+wikipedia
+feedparser
+pycaw
+comtypes
+plyer
+pillow
